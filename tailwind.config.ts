@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{forest:'#173D32',coal:'#252B2A',gold:'#B69A5A',warm:'#F7F7F4',stone:'#ECEDE8',ink:'#242424'},fontFamily:{serif:['"Libre Baskerville"','Georgia','serif'],sans:['Lato','Arial','sans-serif']}}}}

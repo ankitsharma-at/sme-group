@@ -1,0 +1,6 @@
+export const nav=[['/','Home'],['/about','About Us'],['/businesses','Our Businesses'],['/products','Products'],['/infrastructure','Infrastructure'],['/branches','Branches'],['/faqs','FAQs'],['/contact','Contact']]
+export const slides=[['feldspar','Minerals from one of Rajasthan’s key corridors'],['crusher','Crushing and processing for industry'],['roads','Aggregates for roads and construction']]
+export const gallery=['Crusher plant','Mineral stockpiles','Heavy machinery','Mobile crushing unit','Excavation work']
+export const videos=['mobile-crusher','excavation']
+export const branches=[{name:'Corporate office',city:'Bhilwara',state:'Rajasthan',division:'SME Group'}]
+export const faqs=[['What products does SME Group offer?','Gitti, mineral grains, crusher dust and feldspar powder.'],['How can I enquire about products?','Use the enquiry form, or call or email us.'],['Where is SME Group located?','Our office is on Gangapur Road, Karoi Kalan, Bhilwara.'],['How can I contact SME Group?','Phone numbers and email are on the Contact page.'],['How can I request product specifications?','Send an enquiry naming the product and your requirement.']]
